@@ -1,0 +1,6 @@
+projectKey=sonarmaven
+serverUrl=http://localhost:9000
+serverVersion=25.12.0.117093
+dashboardUrl=http://localhost:9000/dashboard?id=sonarmaven
+ceTaskId=4b2b145d-9d56-45c0-9d38-d62708e89bd9
+ceTaskUrl=http://localhost:9000/api/ce/task?id=4b2b145d-9d56-45c0-9d38-d62708e89bd9
